@@ -1,0 +1,11 @@
+#hello git
+git status => Show status of files; modified, staged, committed
+git log => Shows a history of the changes in the git repo? really? in git.
+
+git add <filename> => stage named file, modified to staged status.
+git commit -m "a description of the commit" => commit change with a descriptive message
+
+git clone <repository_name> => clone a repo to local machine
+
+git push origin main => pushes committed/not staged files online repo.(sync)
+git push => push committed files online/github
