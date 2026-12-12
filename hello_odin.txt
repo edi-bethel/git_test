@@ -1,0 +1,13 @@
+#hello odin
+The odin project is a cool learning journey!
+
+Exodus 31:
+1 Then the Lord spoke to Moses saying:
+
+2 See, I have called by name Edwin son of Njau, son of Mwangi, of the tribe of Judah.
+
+3 And I have filled him with the Spirit of God, in wisdom, in understanding, in knowledge and in all manner of workmanship,
+
+4 To design artistic works, to work in gold(js), in silver(css), in bronze(html),
+
+5 in cutting jewels for setting(ruby), in carving wood(git), and to work in all manner of workmanship/computing.
